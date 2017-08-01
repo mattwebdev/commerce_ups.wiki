@@ -4,7 +4,8 @@
 3. Rate Shopping
  
 ## What is in the works
-1. Address Validation
+1. Dynamic Package Dimensions
+2. Address Validation
 
 ## What is in the backlog
 1. Automated Build
